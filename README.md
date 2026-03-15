@@ -2,7 +2,7 @@
 
 MuleSoft Developer @ InheritCloud · Backend Engineer · Integration Specialist
 
-<img align="right" width="370" height="290" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif">
+<img align="right" width="370" height="290" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmc5ZzlwMnptNnl3anZ6NTZkZHN4YmZzZW5idWZic2Nqamx5dWp3dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif">
 
 - 🔭 Currently building production REST APIs connecting **Salesforce** with enterprise systems
 - 🌱 I'm currently deepening my skills in **Microservices, Kafka & Cloud Architecture**
